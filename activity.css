@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: 'Prompt', 'Sarabun', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f0f4ff 0%, #e8f5f0 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.avatar {
+    background: #ffffff;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 6px solid #6c63ff;
+}
+ 
+.avatar:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.avatar:nth-of-type(3) {
+    border-left-color: #2fbf71;
+}
+ 
+.avatar img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #f0f0ff;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.avatar .text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+ 
+.avatar p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6c63ff;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+ 
+.avatar h1 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    line-height: 1.7;
+}
